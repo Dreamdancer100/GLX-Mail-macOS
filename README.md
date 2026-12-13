@@ -21,6 +21,13 @@
 
 ---
 
+## 📸 Screenshots
+
+<p align="center">
+<a href="screenshots/01.png"><img src="screenshots/01.png" width="49%" alt="First start: new GLX Tools mailbox or your own account" title="First start: new GLX Tools mailbox or your own account"></a>
+<a href="screenshots/02.png"><img src="screenshots/02.png" width="49%" alt="Main window with Spam-Check, security check, calendar and address book" title="Main window with Spam-Check, security check, calendar and address book"></a>
+</p>
+
 ## 📖 About GLX Mail macOS
 
 GLX Mail fetches your emails from every provider, sorts them clearly and backs them up automatically. It finds the server settings (IMAP and SMTP) by itself, you only enter your address and password.

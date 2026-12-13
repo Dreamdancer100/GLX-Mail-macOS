@@ -21,6 +21,13 @@
 
 ---
 
+## 📸 Bildschirmfotos
+
+<p align="center">
+<a href="screenshots/01.png"><img src="screenshots/01.png" width="49%" alt="Erster Start: neues Postfach bei GLX Tools oder eigenes Konto eintragen" title="Erster Start: neues Postfach bei GLX Tools oder eigenes Konto eintragen"></a>
+<a href="screenshots/02.png"><img src="screenshots/02.png" width="49%" alt="Hauptfenster mit Spam-Check, Sicherheitscheck, Kalender und Adressbuch" title="Hauptfenster mit Spam-Check, Sicherheitscheck, Kalender und Adressbuch"></a>
+</p>
+
 ## 📖 Über GLX Mail macOS
 
 GLX Mail holt deine Mails von allen Anbietern, sortiert sie übersichtlich und sichert sie automatisch. Die Servereinstellungen (IMAP und SMTP) findet es selbst, du gibst nur Mailadresse und Kennwort ein.
