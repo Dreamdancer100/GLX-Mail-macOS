@@ -25,7 +25,7 @@
 
 <p align="center">
 <a href="screenshots/01.png"><img src="screenshots/01.png" width="49%" alt="Erster Start: neues Postfach bei GLX Tools oder eigenes Konto eintragen" title="Erster Start: neues Postfach bei GLX Tools oder eigenes Konto eintragen"></a>
-<a href="screenshots/02.png"><img src="screenshots/02.png" width="49%" alt="Hauptfenster mit Spam-Check, Sicherheitscheck, Kalender und Adressbuch" title="Hauptfenster mit Spam-Check, Sicherheitscheck, Kalender und Adressbuch"></a>
+<a href="screenshots/02.png"><img src="screenshots/02.png" width="49%" alt="Alle Konten in einem Posteingang, Ordner, Lesebereich mit blockierten Bildern aus dem Internet" title="Alle Konten in einem Posteingang, Ordner, Lesebereich mit blockierten Bildern aus dem Internet"></a>
 </p>
 
 ## 📖 Über GLX Mail macOS

@@ -25,7 +25,7 @@
 
 <p align="center">
 <a href="screenshots/01.png"><img src="screenshots/01.png" width="49%" alt="First start: new GLX Tools mailbox or your own account" title="First start: new GLX Tools mailbox or your own account"></a>
-<a href="screenshots/02.png"><img src="screenshots/02.png" width="49%" alt="Main window with Spam-Check, security check, calendar and address book" title="Main window with Spam-Check, security check, calendar and address book"></a>
+<a href="screenshots/02.png"><img src="screenshots/02.png" width="49%" alt="All accounts in one inbox, folders, reading pane with blocked remote images" title="All accounts in one inbox, folders, reading pane with blocked remote images"></a>
 </p>
 
 ## 📖 About GLX Mail macOS
